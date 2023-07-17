@@ -14,6 +14,11 @@ This project will examine reactivity to JOS using an anagram-solving task.
 
 * Preregistered [here](https://aspredicted.org/CS5_B6W) N = 200
 
+## To-do
+
+* Add some practice items prior to the self-efficacy measure
+
+* Make the number of letters previewed (0,3,5) a within-subject manipulation or it could be (0,4)
 
 ## Possible Versions
 
