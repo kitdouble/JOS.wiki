@@ -18,7 +18,7 @@ This project will examine reactivity to JOS using an anagram-solving task.
 
 * Add some practice items prior to the self-efficacy measure
 
-* Make the number of letters previewed (0,3,5) a within-subject manipulation or it could be (0,4)
+* Make the number of letters previewed (0,3,5) a within-subject manipulation or it could be (0,4) or (0,4,5)
 
 ## Possible Versions
 
