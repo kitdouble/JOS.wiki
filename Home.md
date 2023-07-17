@@ -20,6 +20,8 @@ This project will examine reactivity to JOS using an anagram-solving task.
 
 * Make the number of letters previewed (0,3,5) a within-subject manipulation or it could be **(0,4)** or (0,4,5)
 
+* Change the intro to not be about prospective vs retrospective: Instead, it's about the availability of experience based cues 
+
 ## Possible Versions
 
 1. Limit the solving time
