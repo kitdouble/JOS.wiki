@@ -6,19 +6,17 @@ This project will examine reactivity to JOS using an anagram-solving task.
 
 * Words were subject to bigram analysis and are all included in the Florida word norms. 
 
-* Control participants are yoked to JOS participants (item order and wait time)
+* Control participants are yoked to JOS participants (item order, preview and wait time)
+
+* Items are randomly assigned to either no preview (#####) or preview (HUNC#)
 
 * Untimed solving
 
 * JOS = "How likely is it that you will solve this anagram?"
 
-* Preregistered [here](https://aspredicted.org/CS5_B6W) N = 200
+* Preregistered [here](https://aspredicted.org/WVR_LCH) N = 300
 
 ## To-do
-
-* Add some practice items prior to the self-efficacy measure
-
-* Make the number of letters previewed (0,3,5) a within-subject manipulation or it could be **(0,4)** or (0,4,5)
 
 * Change the intro to not be about prospective vs retrospective: Instead, it's about the availability of experience based cues 
 
