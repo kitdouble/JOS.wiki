@@ -26,3 +26,14 @@ This project will examine reactivity to JOS using an anagram-solving task.
 2. Manipulate the pronouncability of the scrambled anagrams
 3. Change the wording of the JOS (include or don't include the word 'confident')
 4. Add some unsolvable anagrams
+
+
+
+***
+
+## Log
+
+| Date | Version | Source| N|
+| ------------- | ------------- | ------------- |------------- |
+ | 19/07/2023 | version 3.0.0 | Prolific |
+
